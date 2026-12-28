@@ -553,7 +553,7 @@ const projects = [
     n: '05',
     title: 'Built Budget Canary When No Affordable Tool Existed',
     subtitle: 'Building the fix when none exists',
-    desc: 'Small accounting firms had no affordable way to monitor budget variance, so I scoped the requirements, evaluated the options, then built and released a tool with automated reporting, solo.',
+    desc: 'Small businesses had no affordable way to monitor budget variance, so I scoped the requirements, evaluated the options, then built and released a tool with automated reporting, solo.',
     skills: ['Needs assessment', 'Technology evaluation', 'Systems implementation', 'Automated reporting'],
     image: null,
     slot: 'case-budget-canary.png',
@@ -604,10 +604,10 @@ const projects = [
       statLabel: 'built end to end, solo',
     },
     star: {
-      situation: 'Small accounting firms and bookkeepers lack affordable tooling for budget variance monitoring.',
+      situation: 'Small businesses lack affordable tooling for budget variance monitoring.',
       task: 'Design and ship a working product solo: from PRD to architecture to build.',
       action: 'Scoped the PRD, evaluated and chose the stack (Next.js and Supabase), then built the OAuth integrations, payments, and automated reporting.',
-      result: 'Released product covering the full loop from connected books to delivered report.',
+      result: 'Released for small businesses, covering the full loop from connected books to delivered report. An accounting firm version is planned but not yet released.',
     },
   },
 ];
