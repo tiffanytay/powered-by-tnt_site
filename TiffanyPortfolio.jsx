@@ -553,14 +553,14 @@ const projects = [
     n: '05',
     title: 'Built Budget Canary When No Affordable Tool Existed',
     subtitle: 'Building the fix when none exists',
-    desc: 'Small accounting firms had no affordable way to monitor budget variance, so I scoped the requirements, evaluated the options and built a demo-ready tool with automated reporting, solo.',
+    desc: 'Small accounting firms had no affordable way to monitor budget variance, so I scoped the requirements, evaluated the options, then built and released a tool with automated reporting, solo.',
     skills: ['Needs assessment', 'Technology evaluation', 'Systems implementation', 'Automated reporting'],
     image: null,
     slot: 'case-budget-canary.png',
     role: { title: 'Founder', org: 'Budget Canary', dates: '2026–present', reportsTo: 'Self', scope: 'Solo', type: 'Founder role' },
     canary: true,
     tags: ['Next.js', 'Supabase', 'Stripe', 'Resend', 'Claude Code/Design'],
-    link: 'https://budgetcanary.com/waitlist',
+    link: 'https://budgetcanary.com',
     art: (<>
       <path className="a-draw d" pathLength="1" style={{ '--t': '600ms' }} d="M300 50H346L356 60V122H300Z" fill="#ffffff" fillOpacity=".7" stroke="#66c3ff" strokeWidth="1.5" strokeLinejoin="round" />
       <path className="a-draw d" pathLength="1" style={{ '--d': '300ms', '--t': '250ms' }} d="M346 50V60H356" fill="none" stroke="#66c3ff" strokeWidth="1.25" />
@@ -595,19 +595,19 @@ const projects = [
       <path className="a-draw d" pathLength="1" style={{ '--d': '1600ms', '--t': '700ms' }} d="M300 186H540" fill="none" stroke="rgba(102,195,255,.6)" strokeWidth="1" />
       <rect className="a-grow" x="300" y="183" width="240" height="6" fill="#0b6bb0" style={{ '--d': '1900ms', '--t': '700ms' }} />
       <text className="a-fade" x="300" y="212" fill="rgba(11,18,16,.5)" style={{ '--d': '2100ms' }}>built solo</text>
-      <text className="a-fade" x="540" y="212" textAnchor="end" fill="#0b6bb0" style={{ '--d': '2300ms' }}>demo-ready</text>
+      <text className="a-fade" x="540" y="212" textAnchor="end" fill="#0b6bb0" style={{ '--d': '2300ms' }}>released</text>
     </>),
     visual: {
       eyebrow: 'Product Build',
-      flow: ['PRD', 'Architecture', 'Shipped'],
-      stat: 'Demo-ready',
+      flow: ['PRD', 'Architecture', 'Released'],
+      stat: 'Released',
       statLabel: 'built end to end, solo',
     },
     star: {
       situation: 'Small accounting firms and bookkeepers lack affordable tooling for budget variance monitoring.',
       task: 'Design and ship a working product solo: from PRD to architecture to build.',
       action: 'Scoped the PRD, evaluated and chose the stack (Next.js and Supabase), then built the OAuth integrations, payments, and automated reporting.',
-      result: 'Demo-ready product covering the full loop from connected books to delivered report.',
+      result: 'Released product covering the full loop from connected books to delivered report.',
     },
   },
 ];
